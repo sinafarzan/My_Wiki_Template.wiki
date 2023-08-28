@@ -14,3 +14,5 @@
             * origin git@github.com:sinafarzan/ConsoleApp3.git (push)                                    
 
 2. open VS2022 and check these SSH-Remote-Connections under Git/Settings/Source Control/Git Repository Settings/Remotes
+
+3. to connect to GitHub via SSH these [steps](./generate-and-set-private-public-keypair) should be made.

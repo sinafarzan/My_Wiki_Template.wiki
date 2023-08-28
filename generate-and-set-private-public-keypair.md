@@ -1,4 +1,4 @@
-## to check whether an existing SSH-key pair exists:
+### to check whether an existing SSH-key pair exists:
 ls -la ~/.ssh
 
 ## to create a new SSH-key pair

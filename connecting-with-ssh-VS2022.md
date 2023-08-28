@@ -1,4 +1,8 @@
 1. open Git Bash
+
+```
+git clone [Repository_Git_SSH_URL]
+```
     * go to project folder and write the following git commands:
       ```
       git init

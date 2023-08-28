@@ -71,4 +71,6 @@ or
 cat ~/.ssh/ id_ed25519_claudgithub.pub | clip
 ```
 
-### click on Profile/Settings/
+### click on Profile/Settings/SSH and GPG Keys
+
+### 

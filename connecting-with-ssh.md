@@ -1,9 +1,6 @@
 1. open Git Bash
     * go to project folder and write the following git commands:
-      ```
-      git init
-      git add .
-      git commit -m 'Add new project'
+      ```      
       git remote add origin git@github.com:sinafarzan/ConsoleApp3.git
       ```
 

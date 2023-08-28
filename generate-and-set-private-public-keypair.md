@@ -1,3 +1,5 @@
+1. Creation of SSH-keypair
+
 ### to check whether an existing SSH-key pair exists:
 
 ```
@@ -47,6 +49,18 @@ ssh-add ~/.ssh/id_ed25519
 ```
 Identity added: /c/Users/sfarzan/.ssh/id_ed25519_claudgithub ([s.farzan@ymeyer-logistik.com](mailto:s.farzan@ymeyer-logistik.com))
 
+### to test the SSH-Key
+
+```
+ssh -T git@github.com
+```
+
+Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
+Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
+Hi sinafarzan! You've successfully authenticated, but GitHub does not provide shell access.
+
+2. Set public key in GitHub
+
 ### to copy the SSH public key to your clipboard
 
 ```
@@ -57,12 +71,4 @@ or
 cat ~/.ssh/ id_ed25519_claudgithub.pub | clip
 ```
 
-### to test the SSH-Key
-
-```
-ssh -T git@github.com
-```
-
-Are you sure you want to continue connecting (yes/no/[fingerprint])? yes
-Warning: Permanently added 'github.com' (ED25519) to the list of known hosts.
-Hi sinafarzan! You've successfully authenticated, but GitHub does not provide shell access.
+### click on Profile/Settings/

@@ -1,7 +1,7 @@
 ### to check whether an existing SSH-key pair exists:
 ls -la ~/.ssh
 
-## to create a new SSH-key pair
+#### to create a new SSH-key pair
 ssh-keygen -t ed25519 -C [s.farzan@meyer-logistik.com](mailto:s.farzan@meyer-logistik.com)
 
 

@@ -48,6 +48,14 @@ Please install following tools:
 
 # Development Environment
 
+## Clone the application
+
+Clone the application using the following command if it already exists:
+
+```
+git clone [Repository_Git_SSH_URL]
+```
+
 All developers should have tools mentioned here installed on their machine.
 
 ## 1. Git configuration with Visual Studio 2022
@@ -61,31 +69,40 @@ All developers should have tools mentioned here installed on their machine.
 
 ### Connecting to Github using [SSH](./connecting-with-ssh)
 
-## 2. Git command-line configuration
+## 2. Git configuration with command-line
 
-Make sure you have configured your user with Git. This information will be used by Git.
+1. go to the project folder
 
-```
-git config --global user.name "Your Fullname"
-git config --global user.email "Your company Email"
-```
-Windows users should use [Git bash](https://git-scm.com/download/win) for better command-line experience.
+2. open Git Bash
+    * if not existing, download it from [Git bash](https://git-scm.com/download/win)
+    * Windows users should use Git Bash for better command-line experience.
+                
+3. check for user name and user email which will be checked by Git.
 
+    ```
+    git config --global user.name
+    git config --global user.name
+    ```
+    if empty then set these information as below:
+    ```
+    git config --global user.name "Your Fullname"
+    git config --global user.email "Your company Email"
+    ```
+4. set the git repository for the existing project
+    ```
+    git init
+    git add .
+    git commit -m 'Commit message'
+    ```
 If you are not well-versed with Git then you can read the [tutorial](https://github.com/shekhargulati/git-the-missing-tutorial).
 
-## Connecting to Github using [HTTPS](./connecting-with-https)
+### Connecting to Github using [HTTPS](./connecting-with-https)
 
-## Connecting to Github using [SSH](./connecting-with-ssh)
+### Connecting to Github using [SSH](./connecting-with-ssh)
 
 Refer to this [link](https://docs.github.com/en/free-pro-team@latest/github/authenticating-to-github/connecting-to-github-with-ssh) to setup SSH for your Github account.
 
-## Clone the application
 
-Clone the application using the following command.
-
-```
-git clone [Repository_Git_SSH_URL]
-```
 
 ## Building the application
 

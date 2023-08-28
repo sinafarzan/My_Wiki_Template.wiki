@@ -59,6 +59,10 @@ All developers should have tools mentioned here installed on their machine.
 
 ### Connecting to Github using [HTTPS](./connecting-with-https-VS2022)
 
+### Connecting to Github using SSH:
+
+# open Git Bash
+## go to project folder
 
 
 
